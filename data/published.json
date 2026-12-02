@@ -1,0 +1,21 @@
+{
+  "videos": [
+    {
+      "topic_key": "ibn-al-haytham",
+      "language": "darija",
+      "video_id": "okDOi19_nuI",
+      "url": "https://www.youtube.com/watch?v=okDOi19_nuI",
+      "title": "Ibn al-Haytham (Darija test video)",
+      "published_at": "2026-12-01"
+    },
+    {
+      "topic_key": "ibn-al-nafis",
+      "language": "fusha",
+      "video_id": "9_cr_4CSwts",
+      "url": "https://www.youtube.com/watch?v=9_cr_4CSwts",
+      "title": "اكتشف سرّ القلب قبل أوروبا بثلاثة قرون… ثم نُسي!",
+      "published_at": "2026-12-02"
+    }
+  ],
+  "failures": []
+}
