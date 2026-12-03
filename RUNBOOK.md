@@ -8,11 +8,15 @@ Fixed values
 - YouTube via Windsor: connector `youtube`, account `143216`, action `upload_video`.
 - Repo: ouaattamohamed611-bit/shorts-host (public). Work dir for a run: /home/claude/run (create it).
 - Time zone for "today": Europe/Paris.
+- Voice (free): Azure AI Speech free tier (F0: 0.5 M neural TTS characters + 5 h of recognition per month), voice
+  `ar-SA-HamedNeural`, run by the GitHub Actions workflow `.github/workflows/voice.yml` (free for this public repo).
+  The key lives only in the repo secrets `AZURE_SPEECH_KEY` and `AZURE_SPEECH_REGION`, set by the owner: never ask for,
+  print or store them. Speko (paid) is no longer used; do not call it unless the owner asks for it again.
 
 ## 0. Setup
 1. Attach and clone the repo: `add_repo` (owner ouaattamohamed611-bit, repo shorts-host, access push), then clone it to /home/claude/shorts-host
    (check for stray `*:*` files first: `find . -maxdepth 1 -name '*:*'`). Configure `git config user.name Claude`, `user.email noreply@anthropic.com`.
-2. Load tools in ONE ToolSearch call: `select:mcp__Speko__audio_synthesize,mcp__Speko__audio_transcribe,mcp__Windsor_ai_for_Social_Media__execute_action,mcp__Windsor_ai_for_Social_Media__get_data`.
+2. Load tools in ONE ToolSearch call: `select:mcp__Windsor_ai_for_Social_Media__execute_action,mcp__Windsor_ai_for_Social_Media__get_data`.
 3. Check the renderer: `python3 -c "from PIL import features; import numpy; print(features.check('raqm'))"` must print True, `ffmpeg -version` must work,
    and `/usr/share/fonts/truetype/freefont/FreeSerifBold.ttf` must exist. If not: log failure, stop.
 4. No package installs are possible (network is allow-listed). Use what is installed.
@@ -22,6 +26,8 @@ Fixed values
 - A topic already in `videos[].topic_key` is never repeated.
 
 ## 2. Pick and verify a story
+- Drafts first: if `data/drafts/` holds a story whose `topic_key` is not in `videos[]`, copy it to /home/claude/run/story.json
+  and use it (it was already researched with 2+ sources per claim; skip to step 4). Delete the draft file in the publish commit.
 - Topic: a rare, inspiring story from Arab / Islamic-world history that most viewers do not know. Seed ideas (pick one not yet published):
   Ibn al-Nafis (done), Sutayta al-Mahamali, Maryam al-Ijliya (astrolabes), Al-Jazari (automata), Abbas ibn Firnas, Al-Biruni (measured the Earth),
   Ibn Sahl (law of refraction), Al-Kindi, Al-Idrisi (world map), Ahmad ibn Majid, Ibn al-Shatir, Nasir al-Din al-Tusi, Banu Musa brothers,
@@ -48,19 +54,19 @@ Schema (see data/stories/ibn-al-nafis.json):
 - The story needs: hook, who/where/when, the obstacle, the turning point, the result, one-line moral, CTA.
 - Description: Fusha summary, short story, one moral line, a CTA line, a source-honesty line, then 8 to 10 hashtags incl. `#Shorts`.
 
-## 4. Voice (Speko TTS, one call per card, all calls in ONE parallel block)
-Call `audio_synthesize` for each card with this body (replace text with the card's `say`):
-`{"text": "<say>", "intent": {"language": "ar", "optimizeFor": "accuracy"}, "voice": "Omar", "model": "inworld-tts-2", "constraints": {"allowedProviders": {"tts": ["inworld:inworld-tts-2"]}}}`
-- Each result prints a saved path `/tmp/claude-tool-results/.../mcp-Speko-blob-*.wav` and a download URL (valid 15 minutes).
-- Copy the file of card N to `/home/claude/run/clips/cNN.wav` (two digits, card order; use the path printed in the result of that card's call).
-- Fallback if Inworld fails: Cartesia, voice `9cbad5f7-fbf6-4416-a22f-1ecc75ad40a2`, model `sonic-3.5`, provider `cartesia:sonic-3.5`. Do not mix voices within one video.
-- Do not call `voices_search` or `models_list` (huge outputs). If credits run out (check `credits_balance_get` when a call fails), log and stop.
+## 4. Voice (free: Azure Speech F0 on GitHub Actions)
+`python3 -I /home/claude/shorts-host/pipeline/voice_job.py /home/claude/run` (about 2 to 5 minutes).
+It pushes story.json to the `voice-job` branch; the workflow synthesizes EVERY card with `ar-SA-HamedNeural`, transcribes each clip
+(Azure recognition, ar-SA) and force-pushes the result to the `voice-out` branch; the script then replaces /home/claude/run/clips/
+with `cNN.wav` (one per card, card order) and writes /home/claude/run/asr.json. All clips of a video always come from one job, so voices never mix.
+- Exit 7 = the job reported an error (printed; e.g. a missing repo secret or the monthly free quota is used up): log the failure with that message and stop.
+- Exit 6 = no result within 15 minutes: run it once more, then log the failure and stop.
+- Never ask for, print or store the Azure key; it is only in the repo secrets.
 
 ## 5. Voice QA (must pass before building)
-- In ONE parallel block call `audio_transcribe` (language `ar`) for every card using its download URL. Put the results in
-  /home/claude/run/asr.json as `{"1": "text", "2": "text", ...}` and run `python3 -I pipeline/qa_text.py story.json asr.json` (from the run dir, using the repo path).
-- Exit 4 = fail. Re-synthesize failing cards once; if they still fail, reword that sentence (simpler words, different vowelling) and redo. Max 2 rounds, then log failure and stop.
-- If the URL expired, `audio_synthesis_get` with the synthesis_id returns a fresh link.
+- Run `python3 -I /home/claude/shorts-host/pipeline/qa_text.py story.json asr.json` from /home/claude/run.
+- Exit 4 = fail. Azure gives the same audio for the same text, so reword the failing sentences (simpler words, different vowelling)
+  and run step 4 again. Max 2 rounds, then log failure and stop.
 
 ## 6. Build
 1. `python3 -I /home/claude/shorts-host/pipeline/assemble_voice.py story.json clips voice_track.wav timeline.json`. Exit 3 = too long: shorten sentences (or drop a card), re-synthesize the changed cards, repeat steps 5 and 6.
@@ -96,7 +102,8 @@ Result gives `video_id` and URL.
 1. Host branch: the proxy cannot delete branches, so overwrite it with an empty commit:
    new empty dir, `git init -b upload`, add a file EMPTY.txt, commit, `git push -f origin upload`.
 2. In the repo clone: add the entry to `data/published.json` (`topic_key, language "fusha", video_id, url, title, published_at` = Paris date),
-   copy story.json to `data/stories/<topic_key>.json`, commit with the attribution lines, `git push origin main`
+   copy story.json to `data/stories/<topic_key>.json` (and `git rm` its file in `data/drafts/` if it came from there),
+   commit with the attribution lines, `git push origin main`
    (if rejected: `git pull --rebase origin main`, push again). On a failed run add `{"date", "topic_key", "stage", "error"}` to `failures` and push that instead.
 3. Delete /home/claude/run/*.mp4 and wav files if disk space is short.
 

@@ -1,0 +1,45 @@
+# Voice step of the Shorts pipeline, free of charge:
+# Azure AI Speech free tier (F0) + GitHub Actions (free for this public repo).
+# Triggered only by a push to the `voice-job` branch (pipeline/voice_job.py does that).
+# Results (clips/cNN.wav, asr.json, result.json, job_id.txt) are force-pushed to the `voice-out` branch.
+# The Azure key lives only in the repo secrets AZURE_SPEECH_KEY and AZURE_SPEECH_REGION and is never printed.
+name: voice
+on:
+  push:
+    branches: [voice-job]
+permissions:
+  contents: write
+concurrency:
+  group: voice
+  cancel-in-progress: false
+jobs:
+  voice:
+    if: github.repository == 'ouaattamohamed611-bit/shorts-host'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Synthesize and transcribe every card (Azure Speech F0)
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+        run: python3 -I pipeline/azure_voice.py job/story.json out
+      - name: Publish the result to the voice-out branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          mkdir -p out
+          cp job/job_id.txt out/job_id.txt 2>/dev/null || echo unknown > out/job_id.txt
+          [ -f out/result.json ] || echo '{"ok": false, "error": "voice step crashed before writing result.json"}' > out/result.json
+          cd out
+          git init -q -b voice-out
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "voice result $(cat job_id.txt)"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" voice-out
