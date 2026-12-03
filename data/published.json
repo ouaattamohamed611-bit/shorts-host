@@ -55,6 +55,12 @@
       "topic_key": null,
       "stage": "quota",
       "error": "quota reached at 19:36 Paris time: 3 Shorts already published on 2026-12-02 (ibn-al-nafis, al-biruni-earth-radius, al-kindi-frequency-analysis); nothing was published by this run"
+    },
+    {
+      "date": "2026-12-03",
+      "topic_key": "al-idrisi-silver-world-map",
+      "stage": "voice",
+      "error": "Speko workspace out of credit at 19:47 Paris time (402 INSUFFICIENT_CREDITS, credits_balance_get = -0.0004 USD): 12 of 14 narration clips were synthesized, cards 13-14 (moral and CTA) were refused, so voice QA and the build could not run; story researched and scripted (al-Idrisi and his silver world map for Roger II) but nothing was published by this run"
     }
   ]
 }
