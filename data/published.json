@@ -67,6 +67,12 @@
       "topic_key": "al-idrisi-silver-world-map",
       "stage": "voice",
       "error": "Azure voice job al-idrisi-silver-world-map-20261204073502 (Actions run 47290392994) failed at 08:35 Paris time, voice_job.py exit 7: repo secret AZURE_SPEECH_KEY or AZURE_SPEECH_REGION is not set; 0 cards synthesized, same error as the setup test on 2026-12-03 23:21, so the secrets were never added. Nothing was published by this run; the al-Idrisi draft stays in data/drafts for the next run"
+    },
+    {
+      "date": "2026-12-04",
+      "topic_key": "al-idrisi-silver-world-map",
+      "stage": "voice",
+      "error": "Azure voice job al-idrisi-silver-world-map-20261204123520 (Actions run 47335650544) failed at 13:35 Paris time, voice_job.py exit 7: repo secret AZURE_SPEECH_KEY or AZURE_SPEECH_REGION is not set; 0 cards synthesized. Third run in a row with this error (setup test 2026-12-03 23:21, run 08:35, this run), so the secrets are still missing. Speko was not called (retired in the runbook). Nothing was published by this run (0/3 today); the al-Idrisi draft stays in data/drafts for the next run"
     }
   ]
 }
