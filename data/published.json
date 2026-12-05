@@ -95,6 +95,12 @@
       "topic_key": "al-idrisi-silver-world-map",
       "stage": "voice",
       "error": "Azure voice job al-idrisi-silver-world-map-20261204183503 (Actions run 47399290025) failed at 19:35 Paris time, voice_job.py exit 7: repo secret AZURE_SPEECH_KEY or AZURE_SPEECH_REGION is not set; 0 cards synthesized. Fourth failure in a row with this error (setup test 2026-12-03 23:21, runs 08:35, 13:35 and this one), so the secrets are still missing. Speko was not called (retired in the runbook). Nothing was published by this run and none today (0/3 on 2026-12-04); the al-Idrisi draft stays in data/drafts for the next run"
+    },
+    {
+      "date": "2026-12-05",
+      "topic_key": "al-khwarizmi-algorithm-name",
+      "stage": "publish",
+      "error": "Windsor youtube upload_video refused twice at 19:56 and 19:57 Paris time: \"Windsor's daily YouTube upload capacity is used up. It resets at midnight Pacific Time\" (= 09:00 Paris). The Short (al-Khwarizmi, the word algorithm is his name) was fully built and passed every check (voice QA mean 0.98, 57.17 s, 1080x1920, -14.6 LUFS, true peak -1.7 dBFS, 34.7 MB) but no video id was returned and nothing was uploaded (2/3 published today). The story is saved in data/drafts for the next run; a run that starts before 09:00 Paris will probably hit the same Windsor limit. Earlier in this run the first Azure voice job failed on card 11 with HTTP 401 from the STT endpoint (10 cards done); the immediate retry succeeded"
     }
   ]
 }
