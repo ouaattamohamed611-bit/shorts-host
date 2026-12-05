@@ -12,7 +12,11 @@ import sys, os, io, json, time, wave, html, array, traceback
 import urllib.request, urllib.error
 
 STORY, OUT = sys.argv[1], sys.argv[2]
-VOICE = os.environ.get('AZURE_VOICE', 'ar-SA-HamedNeural')
+_story = json.load(open(STORY, encoding='utf-8'))
+# A job may name its own voice (story.json "voice", e.g. the Instagram reels use "ar-MA-JamalNeural");
+# the Shorts name none and keep ar-SA-HamedNeural.  Recognition (for the QA) always runs in ar-SA (Fusha).
+VOICE = _story.get('voice') or os.environ.get('AZURE_VOICE', 'ar-SA-HamedNeural')
+SSML_LANG = '-'.join(VOICE.split('-')[:2])
 LANG = 'ar-SA'
 os.makedirs(os.path.join(OUT, 'clips'), exist_ok=True)
 res = {'ok': False, 'voice': VOICE, 'cards': 0, 'chars': 0, 'error': None}
@@ -80,14 +84,14 @@ def main():
     region = os.environ.get('AZURE_SPEECH_REGION', '').strip().lower().replace(' ', '')
     if not key or not region:
         raise RuntimeError('repo secret AZURE_SPEECH_KEY or AZURE_SPEECH_REGION is not set')
-    cards = json.load(open(STORY, encoding='utf-8'))['cards']
+    cards = _story['cards']
     tts_url = 'https://%s.tts.speech.microsoft.com/cognitiveservices/v1' % region
     stt_url = ('https://%s.stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1'
                '?language=%s&format=simple' % (region, LANG))
     asr = {}
     for i, card in enumerate(cards, 1):
         text = card['say']
-        ssml = "<speak version='1.0' xml:lang='%s'><voice name='%s'>%s</voice></speak>" % (LANG, VOICE, html.escape(text))
+        ssml = "<speak version='1.0' xml:lang='%s'><voice name='%s'>%s</voice></speak>" % (SSML_LANG, VOICE, html.escape(text))
         audio = post(tts_url, ssml.encode('utf-8'), {
             'Ocp-Apim-Subscription-Key': key,
             'Content-Type': 'application/ssml+xml',
