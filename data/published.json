@@ -1,100 +1,100 @@
 {
- "videos": [
-  {
-   "topic_key": "ibn-al-haytham",
-   "language": "darija",
-   "video_id": "okDOi19_nuI",
-   "url": "https://www.youtube.com/watch?v=okDOi19_nuI",
-   "title": "Ibn al-Haytham (Darija test video)",
-   "published_at": "2026-12-01"
-  },
-  {
-   "topic_key": "ibn-al-nafis",
-   "language": "fusha",
-   "video_id": "9_cr_4CSwts",
-   "url": "https://www.youtube.com/watch?v=9_cr_4CSwts",
-   "title": "اكتشف سرّ القلب قبل أوروبا بثلاثة قرون… ثم نُسي!",
-   "published_at": "2026-12-02"
-  },
-  {
-   "topic_key": "al-biruni-earth-radius",
-   "language": "fusha",
-   "video_id": "lqoA51x-aao",
-   "url": "https://www.youtube.com/watch?v=lqoA51x-aao",
-   "title": "كيف قاس البيروني الأرض كلّها… من فوق جبل؟ 🌍",
-   "published_at": "2026-12-02"
-  },
-  {
-   "topic_key": "al-kindi-frequency-analysis",
-   "language": "fusha",
-   "video_id": "Ph2ntIfgUgs",
-   "url": "https://www.youtube.com/watch?v=Ph2ntIfgUgs",
-   "title": "الكندي: كيف تفكّ رسالة سرّية بلا مفتاح؟ عدّ الحروف! 🔐",
-   "published_at": "2026-12-02"
-  },
-  {
-   "topic_key": "banu-musa-self-playing-instrument",
-   "language": "fusha",
-   "video_id": "ooKznbxZwi0",
-   "url": "https://www.youtube.com/watch?v=ooKznbxZwi0",
-   "title": "ثلاثة أيتام في بغداد… اخترعوا آلة تعزف وحدها! 🎶",
-   "published_at": "2026-12-03"
-  },
-  {
-   "topic_key": "al-sufi-andromeda-galaxy",
-   "language": "fusha",
-   "video_id": "F_DVyg-9ndQ",
-   "url": "https://www.youtube.com/watch?v=F_DVyg-9ndQ",
-   "title": "رصد مجرّة أخرى قبل أكثر من ألف عام… بلا تلسكوب! 🌌",
-   "published_at": "2026-12-03"
-  },
-  {
-   "topic_key": "al-idrisi-silver-world-map",
-   "language": "fusha",
-   "video_id": "IOPDD5Iw3n4",
-   "url": "https://www.youtube.com/watch?v=IOPDD5Iw3n4",
-   "title": "خريطة للعالم نُقشت على الفضّة… ثم اختفت! حكاية الإدريسي 🗺️",
-   "published_at": "2026-12-05"
-  },
-  {
-   "topic_key": "hunayn-ibn-ishaq-expelled-student",
-   "language": "fusha",
-   "video_id": "S0rUUI6f3Ko",
-   "url": "https://www.youtube.com/watch?v=S0rUUI6f3Ko",
-   "title": "طرده أستاذه… فصار رئيس أطباء الخليفة! حكاية حنين بن إسحاق 📜",
-   "published_at": "2026-12-05"
-  }
- ],
- "failures": [
-  {
-   "date": "2026-12-02",
-   "topic_key": null,
-   "stage": "quota",
-   "error": "quota reached at 19:36 Paris time: 3 Shorts already published on 2026-12-02 (ibn-al-nafis, al-biruni-earth-radius, al-kindi-frequency-analysis); nothing was published by this run"
-  },
-  {
-   "date": "2026-12-03",
-   "topic_key": "al-idrisi-silver-world-map",
-   "stage": "voice",
-   "error": "Speko workspace out of credit at 19:47 Paris time (402 INSUFFICIENT_CREDITS, credits_balance_get = -0.0004 USD): 12 of 14 narration clips were synthesized, cards 13-14 (moral and CTA) were refused, so voice QA and the build could not run; story researched and scripted (al-Idrisi and his silver world map for Roger II) but nothing was published by this run"
-  },
-  {
-   "date": "2026-12-04",
-   "topic_key": "al-idrisi-silver-world-map",
-   "stage": "voice",
-   "error": "Azure voice job al-idrisi-silver-world-map-20261204073502 (Actions run 47290392994) failed at 08:35 Paris time, voice_job.py exit 7: repo secret AZURE_SPEECH_KEY or AZURE_SPEECH_REGION is not set; 0 cards synthesized, same error as the setup test on 2026-12-03 23:21, so the secrets were never added. Nothing was published by this run; the al-Idrisi draft stays in data/drafts for the next run"
-  },
-  {
-   "date": "2026-12-04",
-   "topic_key": "al-idrisi-silver-world-map",
-   "stage": "voice",
-   "error": "Azure voice job al-idrisi-silver-world-map-20261204123520 (Actions run 47335650544) failed at 13:35 Paris time, voice_job.py exit 7: repo secret AZURE_SPEECH_KEY or AZURE_SPEECH_REGION is not set; 0 cards synthesized. Third run in a row with this error (setup test 2026-12-03 23:21, run 08:35, this run), so the secrets are still missing. Speko was not called (retired in the runbook). Nothing was published by this run (0/3 today); the al-Idrisi draft stays in data/drafts for the next run"
-  },
-  {
-   "date": "2026-12-04",
-   "topic_key": "al-idrisi-silver-world-map",
-   "stage": "voice",
-   "error": "Azure voice job al-idrisi-silver-world-map-20261204183503 (Actions run 47399290025) failed at 19:35 Paris time, voice_job.py exit 7: repo secret AZURE_SPEECH_KEY or AZURE_SPEECH_REGION is not set; 0 cards synthesized. Fourth failure in a row with this error (setup test 2026-12-03 23:21, runs 08:35, 13:35 and this one), so the secrets are still missing. Speko was not called (retired in the runbook). Nothing was published by this run and none today (0/3 on 2026-12-04); the al-Idrisi draft stays in data/drafts for the next run"
-  }
- ]
+  "videos": [
+    {
+      "topic_key": "ibn-al-haytham",
+      "language": "darija",
+      "video_id": "okDOi19_nuI",
+      "url": "https://www.youtube.com/watch?v=okDOi19_nuI",
+      "title": "Ibn al-Haytham (Darija test video)",
+      "published_at": "2026-12-01"
+    },
+    {
+      "topic_key": "ibn-al-nafis",
+      "language": "fusha",
+      "video_id": "9_cr_4CSwts",
+      "url": "https://www.youtube.com/watch?v=9_cr_4CSwts",
+      "title": "اكتشف سرّ القلب قبل أوروبا بثلاثة قرون… ثم نُسي!",
+      "published_at": "2026-12-02"
+    },
+    {
+      "topic_key": "al-biruni-earth-radius",
+      "language": "fusha",
+      "video_id": "lqoA51x-aao",
+      "url": "https://www.youtube.com/watch?v=lqoA51x-aao",
+      "title": "كيف قاس البيروني الأرض كلّها… من فوق جبل؟ 🌍",
+      "published_at": "2026-12-02"
+    },
+    {
+      "topic_key": "al-kindi-frequency-analysis",
+      "language": "fusha",
+      "video_id": "Ph2ntIfgUgs",
+      "url": "https://www.youtube.com/watch?v=Ph2ntIfgUgs",
+      "title": "الكندي: كيف تفكّ رسالة سرّية بلا مفتاح؟ عدّ الحروف! 🔐",
+      "published_at": "2026-12-02"
+    },
+    {
+      "topic_key": "banu-musa-self-playing-instrument",
+      "language": "fusha",
+      "video_id": "ooKznbxZwi0",
+      "url": "https://www.youtube.com/watch?v=ooKznbxZwi0",
+      "title": "ثلاثة أيتام في بغداد… اخترعوا آلة تعزف وحدها! 🎶",
+      "published_at": "2026-12-03"
+    },
+    {
+      "topic_key": "al-sufi-andromeda-galaxy",
+      "language": "fusha",
+      "video_id": "F_DVyg-9ndQ",
+      "url": "https://www.youtube.com/watch?v=F_DVyg-9ndQ",
+      "title": "رصد مجرّة أخرى قبل أكثر من ألف عام… بلا تلسكوب! 🌌",
+      "published_at": "2026-12-03"
+    },
+    {
+      "topic_key": "al-idrisi-silver-world-map",
+      "language": "fusha",
+      "video_id": "IOPDD5Iw3n4",
+      "url": "https://www.youtube.com/watch?v=IOPDD5Iw3n4",
+      "title": "خريطة للعالم نُقشت على الفضّة… ثم اختفت! حكاية الإدريسي 🗺️",
+      "published_at": "2026-12-05"
+    },
+    {
+      "topic_key": "hunayn-ibn-ishaq-expelled-student",
+      "language": "fusha",
+      "video_id": "S0rUUI6f3Ko",
+      "url": "https://www.youtube.com/watch?v=S0rUUI6f3Ko",
+      "title": "طرده أستاذه… فصار رئيس أطباء الخليفة! حكاية حنين بن إسحاق 📜",
+      "published_at": "2026-12-05"
+    }
+  ],
+  "failures": [
+    {
+      "date": "2026-12-02",
+      "topic_key": null,
+      "stage": "quota",
+      "error": "quota reached at 19:36 Paris time: 3 Shorts already published on 2026-12-02 (ibn-al-nafis, al-biruni-earth-radius, al-kindi-frequency-analysis); nothing was published by this run"
+    },
+    {
+      "date": "2026-12-03",
+      "topic_key": "al-idrisi-silver-world-map",
+      "stage": "voice",
+      "error": "Speko workspace out of credit at 19:47 Paris time (402 INSUFFICIENT_CREDITS, credits_balance_get = -0.0004 USD): 12 of 14 narration clips were synthesized, cards 13-14 (moral and CTA) were refused, so voice QA and the build could not run; story researched and scripted (al-Idrisi and his silver world map for Roger II) but nothing was published by this run"
+    },
+    {
+      "date": "2026-12-04",
+      "topic_key": "al-idrisi-silver-world-map",
+      "stage": "voice",
+      "error": "Azure voice job al-idrisi-silver-world-map-20261204073502 (Actions run 47290392994) failed at 08:35 Paris time, voice_job.py exit 7: repo secret AZURE_SPEECH_KEY or AZURE_SPEECH_REGION is not set; 0 cards synthesized, same error as the setup test on 2026-12-03 23:21, so the secrets were never added. Nothing was published by this run; the al-Idrisi draft stays in data/drafts for the next run"
+    },
+    {
+      "date": "2026-12-04",
+      "topic_key": "al-idrisi-silver-world-map",
+      "stage": "voice",
+      "error": "Azure voice job al-idrisi-silver-world-map-20261204123520 (Actions run 47335650544) failed at 13:35 Paris time, voice_job.py exit 7: repo secret AZURE_SPEECH_KEY or AZURE_SPEECH_REGION is not set; 0 cards synthesized. Third run in a row with this error (setup test 2026-12-03 23:21, run 08:35, this run), so the secrets are still missing. Speko was not called (retired in the runbook). Nothing was published by this run (0/3 today); the al-Idrisi draft stays in data/drafts for the next run"
+    },
+    {
+      "date": "2026-12-04",
+      "topic_key": "al-idrisi-silver-world-map",
+      "stage": "voice",
+      "error": "Azure voice job al-idrisi-silver-world-map-20261204183503 (Actions run 47399290025) failed at 19:35 Paris time, voice_job.py exit 7: repo secret AZURE_SPEECH_KEY or AZURE_SPEECH_REGION is not set; 0 cards synthesized. Fourth failure in a row with this error (setup test 2026-12-03 23:21, runs 08:35, 13:35 and this one), so the secrets are still missing. Speko was not called (retired in the runbook). Nothing was published by this run and none today (0/3 on 2026-12-04); the al-Idrisi draft stays in data/drafts for the next run"
+    }
+  ]
 }
