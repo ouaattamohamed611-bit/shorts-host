@@ -1,0 +1,121 @@
+{
+ "topic_key": "reel-diamond-collection",
+ "voice": "ar-MA-JamalNeural",
+ "caption": "أي عطر من مجموعة Diamond كيشبهك؟ 💎\nستة عطور Eau de Parfum، والقنينة ديالهم منقوشة بنقوش الألماس:\n\n🖤 Black Carbon Diamond: شرقي وخشبي، كيبدا بانتعاش البرغموت\n🤍 White Regent Diamond: أنيق وناعم، كيبدا بالتين والهيل والشاي\n💚 Emerald Soul Diamond: منعش وأنيق، كيبدا بالبرغموت واليوسفي\n🧡 Nude Coral Diamond: دافئ وناعم، كيبدا بالزعفران والبرغموت\n✨ Black Diamond Incense: عطر بخوري بلمسة فخمة\n💎 Cullinan Diamond Iris: أنيق، كيبدا بمزيج فاكهي من الأناناس\n\n💰 كل عطر بـ 520 درهم والتوصيل فابور\n🚚 التوصيل فابور | 💵 الخلاص عند الاستلام\n⏱️ كيوصلك الطلب ما بين 24 و72 ساعة، وتقدر تفحصو وتبدلو ولا ترجعو\n📩 صيفط لينا ميساج باش تكوموندي\n\n#عطور #المغرب #parfummaroc #monparfum #parfum #maroc #eaudeparfum #diamond #ibraq #reels",
+ "cards": [
+  {
+   "kind": "hook",
+   "img": [
+    "black-carbon-diamond",
+    "white-regent-diamond",
+    "emerald-soul-diamond"
+   ],
+   "lines": [
+    "أي عطر من {Diamond}",
+    "يشبهك أنت؟"
+   ],
+   "say": "أَيُّ عِطْرٍ مِنْ مَجْمُوعَةِ دَايْمُونْد يُشْبِهُكَ؟"
+  },
+  {
+   "kind": "",
+   "img": [
+    "nude-coral-diamond",
+    "black-diamond-incense",
+    "cullinan-diamond-iris"
+   ],
+   "lines": [
+    "{ستة} عطور",
+    "بزجاجة بنقوش الألماس"
+   ],
+   "say": "عِنْدَنَا سِتَّةُ عُطُورٍ، بِزُجَاجَةٍ بِنُقُوشِ الْأَلْمَاسِ."
+  },
+  {
+   "kind": "",
+   "img": "black-carbon-diamond",
+   "lines": [
+    "{Black Carbon Diamond}",
+    "شرقي وخشبي"
+   ],
+   "say": "بْلَاكْ كَارْبُونْ: شَرْقِيٌّ وَخَشَبِيٌّ، يَبْدَأُ بِانْتِعَاشِ الْبِرْغَمُوتِ."
+  },
+  {
+   "kind": "",
+   "img": "white-regent-diamond",
+   "lines": [
+    "{White Regent Diamond}",
+    "أنيق وناعم"
+   ],
+   "say": "وَايْتْ رِيجِنْتْ: أَنِيقٌ وَنَاعِمٌ، يَبْدَأُ بِمَزِيجِ التِّينِ وَالْهَيْلِ وَالشَّايِ."
+  },
+  {
+   "kind": "",
+   "img": "emerald-soul-diamond",
+   "lines": [
+    "{Emerald Soul Diamond}",
+    "منعش وأنيق"
+   ],
+   "say": "إِمِرَالْدْ سُولْ: مُنْعِشٌ وَأَنِيقٌ، يَبْدَأُ بِالْبِرْغَمُوتِ وَالْيُوسُفِيِّ."
+  },
+  {
+   "kind": "",
+   "img": "nude-coral-diamond",
+   "lines": [
+    "{Nude Coral Diamond}",
+    "دافئ وناعم"
+   ],
+   "say": "نُودْ كُورَالْ: دَافِئٌ وَنَاعِمٌ، يَبْدَأُ بِمَزِيجِ الزَّعْفَرَانِ وَالْبِرْغَمُوتِ."
+  },
+  {
+   "kind": "",
+   "img": "black-diamond-incense",
+   "lines": [
+    "{Black Diamond Incense}",
+    "بخوري بلمسة فخمة"
+   ],
+   "say": "بْلَاكْ دَايْمُونْدْ إِنْسِنْسْ: بَخُورِيٌّ بِلَمْسَةٍ فَخْمَةٍ."
+  },
+  {
+   "kind": "",
+   "img": "cullinan-diamond-iris",
+   "lines": [
+    "{Cullinan Diamond Iris}",
+    "أنيق بمزيج فاكهي"
+   ],
+   "say": "كُولِينَانْ دَايْمُونْدْ آيْرِسْ: أَنِيقٌ، يَبْدَأُ بِمَزِيجٍ فَاكِهِيٍّ مِنَ الْأَنَانَاسِ."
+  },
+  {
+   "kind": "",
+   "img": [
+    "black-carbon-diamond",
+    "white-regent-diamond",
+    "emerald-soul-diamond",
+    "nude-coral-diamond",
+    "black-diamond-incense",
+    "cullinan-diamond-iris"
+   ],
+   "lines": [
+    "{520 درهم} لكل عطر",
+    "والتوصيل {مجاني}"
+   ],
+   "say": "الثَّمَنُ: خَمْسُمِائَةٍ وَعِشْرُونَ دِرْهَمًا لِكُلِّ عِطْرٍ، وَالتَّوْصِيلُ مَجَّانِيٌّ."
+  },
+  {
+   "kind": "",
+   "img": "emerald-soul-diamond",
+   "lines": [
+    "يمكنك {فحص} الطلب",
+    "{وتبديله} أو {إرجاعه}"
+   ],
+   "say": "وَيُمْكِنُكَ فَحْصُ الطَّلَبِ، وَتَبْدِيلُهُ أَوْ إِرْجَاعُهُ."
+  },
+  {
+   "kind": "cta",
+   "img": "black-diamond-incense",
+   "lines": [
+    "الدفع عند الاستلام",
+    "راسلنا {الآن}"
+   ],
+   "say": "وَالدَّفْعُ عِنْدَ الِاسْتِلَامِ. رَاسِلْنَا الْآنَ."
+  }
+ ]
+}
