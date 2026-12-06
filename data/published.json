@@ -117,6 +117,12 @@
       "topic_key": "al-khwarizmi-algorithm-name",
       "stage": "publish",
       "error": "Windsor youtube upload_video refused twice at 19:56 and 19:57 Paris time: \"Windsor's daily YouTube upload capacity is used up. It resets at midnight Pacific Time\" (= 09:00 Paris). The Short (al-Khwarizmi, the word algorithm is his name) was fully built and passed every check (voice QA mean 0.98, 57.17 s, 1080x1920, -14.6 LUFS, true peak -1.7 dBFS, 34.7 MB) but no video id was returned and nothing was uploaded (2/3 published today). The story is saved in data/drafts for the next run; a run that starts before 09:00 Paris will probably hit the same Windsor limit. Earlier in this run the first Azure voice job failed on card 11 with HTTP 401 from the STT endpoint (10 cards done); the immediate retry succeeded"
+    },
+    {
+      "date": "2026-12-06",
+      "topic_key": "zubaydah-darb-and-canal",
+      "stage": "publish",
+      "error": "Windsor youtube upload_video refused at 19:55 Paris time: \"Windsor's daily YouTube upload capacity is used up. It resets at midnight Pacific Time\" (= 09:00 Paris). The retry 30 s later was blocked by the harness permission classifier ([Unauthorized Access]) and was not worked around, so no video id was returned and nothing was uploaded (2/3 published today: al-khwarizmi-algorithm-name and ibn-fadlan-13th-warrior). The Short (Zubaydah, the pilgrim road named after her and her water canal to Mecca) was fully built and passed every check (voice QA mean 0.96 min 0.77, 52.4 s, 1080x1920, -14.6 LUFS, true peak -1.8 dBFS, 32 MB, preview frames inspected). The story is saved in data/drafts for the next run; a run that starts before 09:00 Paris will probably hit the same Windsor limit. Earlier in this run the first Azure voice job failed with HTTP 401 from the STT endpoint after 10 of 11 cards (same blip as on 2026-12-05); the immediate retry succeeded."
     }
   ]
 }
