@@ -23,5 +23,12 @@
    "duration": 50.65
   }
  ],
- "failures": []
+ "failures": [
+  {
+   "date": "2026-12-08",
+   "topic_key": "reel-itr-shita-wa-sayf",
+   "stage": "4 voice (redo after step 5: price number missing from the transcript)",
+   "error": "voice job exit 7 twice: HTTP 401 from Azure speech-to-text on card 9 of 11, both times; the first job a few minutes earlier succeeded. Nothing was published."
+  }
+ ]
 }
