@@ -153,6 +153,12 @@
       "topic_key": "al-kashi-pi-sixteen-digits",
       "stage": "publish",
       "error": "Windsor youtube upload_video refused at 14:00 Paris time with: \"You reached the daily YouTube upload limit for this team: 1 upload a day. 0 uploads remain today. The count resets at midnight Pacific Time. Paid plans allow up to 100 YouTube uploads a day.\" (reset = 09:00 Paris). It is a quota refusal, so the call was not retried and no workaround was tried; no video id was returned and nothing was uploaded (1/3 published today: ahmad-ibn-majid-sea-guide-in-verse at 09:08 Paris, which used today's single upload). The Short (al-Kashi: pi to 16 decimals with a 805,306,368-sided polygon, aiming at a hair's-width error on the circle of the universe) was fully built and passed every check (voice QA mean 0.94 min 0.72, 57.8 s, 1080x1920, -14.5 LUFS, true peak -1.3 dBFS, 34.8 MB, preview and final frames inspected). The story (researched with 2+ sources per claim) is saved in data/drafts for the next run. Note: the Windsor limit is now stated as 1 upload per day (2 uploads still worked on 2026-12-06), so only the first run after 09:00 Paris can publish; later runs on the same Pacific day will be refused until the Windsor plan is upgraded (Basic: up to 100 uploads a day) or another upload route is approved by the owner."
+    },
+    {
+      "date": "2026-12-09",
+      "topic_key": "al-kashi-pi-sixteen-digits",
+      "stage": "publish",
+      "error": "Windsor youtube upload_video refused at 19:41 Paris time with: \"You reached the daily YouTube upload limit for this team: 1 upload a day. 0 uploads remain today. The count resets at midnight Pacific Time. Paid plans allow up to 100 YouTube uploads a day.\" (reset = 09:00 Paris). It is a quota refusal, so the call was not retried and no workaround was tried; no video id was returned and nothing was uploaded (1/3 published today: ahmad-ibn-majid-sea-guide-in-verse at 09:08 Paris, which used today's single upload). The Short (al-Kashi: pi to 16 decimals with a 805,306,368-sided polygon) was rebuilt from the saved draft and passed every check (Azure voice job ok, voice QA mean 0.94 min 0.72, 57.8 s, 1080x1920, -14.5 LUFS, true peak -1.2 dBFS, 34.8 MB, preview and final frames inspected). The story stays in data/drafts for the next run. Second run in a row blocked by this same Windsor limit: only the first run after 09:00 Paris each Pacific day can publish until the Windsor plan is upgraded (Basic: up to 100 uploads a day) or another upload route is approved by the owner."
     }
   ]
 }
