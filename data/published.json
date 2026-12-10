@@ -173,6 +173,12 @@
       "topic_key": "ibn-sahl-refraction-two-manuscripts",
       "stage": "publish",
       "error": "Windsor youtube upload_video refused at 13:44 Paris time with: \"You reached the daily YouTube upload limit for this team: 1 upload a day. 0 uploads remain today. The count resets at midnight Pacific Time. Paid plans allow up to 100 YouTube uploads a day.\" (reset = 09:00 Paris; get_current_user shows plan Trial, not paid). Called once, not retried, no workaround; no video id was returned and nothing was uploaded (1/3 published today: al-kashi-pi-sixteen-digits at 09:08 Paris, which used today's single upload). The Short (Ibn Sahl: his treatise split between Damascus and Tehran, a relation equivalent to the law of refraction) was fully built and passed every check (voice QA mean 0.96 min 0.68, 57.72 s, 1080x1920, -14.5 LUFS, true peak -1.8 dBFS, 34.9 MB, preview and final frames inspected). The story (2+ sources per claim) is saved in data/drafts for the first run after 09:00 Paris. Until the Windsor plan is upgraded or the owner approves another upload route, only one of the three daily runs can publish."
+    },
+    {
+      "date": "2026-12-10",
+      "topic_key": "ibn-sahl-refraction-two-manuscripts",
+      "stage": "publish",
+      "error": "Windsor youtube upload_video refused at about 19:42 Paris time with: \"You reached the daily YouTube upload limit for this team: 1 upload a day. 0 uploads remain today. The count resets at midnight Pacific Time. Paid plans allow up to 100 YouTube uploads a day.\" (reset = 09:00 Paris). Called once, not retried, no workaround; no video id was returned and nothing was uploaded (1/3 published today: al-kashi-pi-sixteen-digits, which used today's single upload). get_current_user still shows plan Trial. The Short was rebuilt from the draft and passed every check (the first Azure voice job failed with HTTP 401 from the STT endpoint after 10 of 12 cards, the retry succeeded; voice QA mean 0.96 min 0.68, 57.72 s, 1080x1920, -14.5 LUFS, true peak -1.8 dBFS, 34.9 MB, preview and final frames inspected). The draft stays in data/drafts for the first run after 09:00 Paris. The finished mp4 and its title/description were also sent to the owner, who may upload it by hand; if that happens, the topic must be added to videos[] so the draft is not published a second time."
     }
   ]
 }
