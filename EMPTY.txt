@@ -1,0 +1,1 @@
+reel-upload is a temporary hosting branch for Instagram reels; it is emptied after every publish.
