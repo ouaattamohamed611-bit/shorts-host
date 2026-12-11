@@ -1,0 +1,44 @@
+# Voice step for the long companion videos, free of charge (Azure AI Speech free tier F0 + GitHub Actions).
+# Lives ONLY on the temporary branch `voice-long-job`, which is also what triggers it; it is not part of main.
+# Results (clips/NNNN.wav, asr.json, result.json, job_id.txt) are force-pushed to the `voice-long-out` branch.
+# The Azure key lives only in the repo secrets AZURE_SPEECH_KEY and AZURE_SPEECH_REGION and is never printed.
+name: voice-long
+on:
+  push:
+    branches: [voice-long-job]
+permissions:
+  contents: write
+concurrency:
+  group: voice-long
+  cancel-in-progress: false
+jobs:
+  voice:
+    if: github.repository == 'ouaattamohamed611-bit/shorts-host'
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Synthesize and transcribe every item (Azure Speech F0)
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+        run: python3 -I pipeline/azure_voice_long.py job/items.json out
+      - name: Publish the result to the voice-long-out branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          mkdir -p out
+          cp job/job_id.txt out/job_id.txt 2>/dev/null || echo unknown > out/job_id.txt
+          [ -f out/result.json ] || echo '{"ok": false, "error": "voice step crashed before writing result.json"}' > out/result.json
+          cd out
+          git init -q -b voice-long-out
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "voice-long result $(cat job_id.txt)"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" voice-long-out
