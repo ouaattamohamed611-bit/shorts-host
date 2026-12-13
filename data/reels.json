@@ -76,6 +76,18 @@
    ],
    "duration": 43.07,
    "note": "Price 779 MAD is on screen and in the caption but not spoken: the speech check heard only '79' in two voice runs (both wordings of seven hundred and seventy-nine)."
+  },
+  {
+   "topic_key": "reel-ayna-tarosh-al-itr",
+   "media_id": "18175270927472590",
+   "url": "https://www.instagram.com/reel/Dg5qFp4B8ch/",
+   "title": "هل ترش عطرك في المكان الصحيح؟",
+   "published_at": "2026-12-13",
+   "products": [
+    "tobacco collection"
+   ],
+   "duration": 48.33,
+   "note": "First build failed the true-peak check (-0.3 dBFS, one AAC overshoot spike at 0.8 s). Rebuilt once with mix_final.py LIMIT 0.70 instead of 0.80 in a temporary copy (-2.1 dBFS, -14.2 LUFS). Repo code unchanged."
   }
  ],
  "failures": [
