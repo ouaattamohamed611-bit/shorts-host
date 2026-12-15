@@ -100,6 +100,19 @@
    ],
    "duration": 42.27,
    "note": "First voice job failed with HTTP 401 from Azure speech-to-text after 10 of 12 cards; the retry passed. Card 4 was then reworded once because its transcript heard 'الشايب' for 'الشاي'."
+  },
+  {
+   "topic_key": "reel-tarakiz-al-itr",
+   "media_id": "17968026276250890",
+   "url": "https://www.instagram.com/reel/Dg-0SOVT_VW/",
+   "title": "ماذا تعني الكلمات على علبة عطرك؟",
+   "published_at": "2026-12-15",
+   "products": [
+    "tobacco collection",
+    "diamond collection"
+   ],
+   "duration": 48.82,
+   "note": "Tip reel: Extrait de Parfum vs Eau de Parfum vs Eau de Toilette (order only, no percentages; facts checked on The Perfume Shop, Marie Claire UK, Sephora UK, Escentual). First voice run heard the Tobacco price as '-ون' (card 8); card 8 was reworded to the first reel's price sentence and the second run had 470 and 520 in the transcript. First build failed the true-peak check (-0.8 dBFS); rebuilt once with mix_final.py LIMIT 0.70 in a temporary copy (-2.2 dBFS, -14.3 LUFS). Repo code unchanged."
   }
  ],
  "failures": [
