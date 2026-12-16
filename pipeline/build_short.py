@@ -39,7 +39,8 @@ with open(W + '/list.txt', 'w') as f:
     f.write("file '%s/seg0.mp4'\nfile '%s/seg1.mp4'\n" % (W, W))
 run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', W + '/list.txt', '-c', 'copy', W + '/video.part.mp4'])
 run(['ffmpeg', '-y', '-loglevel', 'error', '-i', W + '/video.part.mp4', '-i', W + '/mix.wav', '-map', '0:v', '-map', '1:a',
-     '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', W + '/final.part.mp4'])
+     # 256k: at 192k the AAC encoder can overshoot a hook transient by ~1.5 dB and fail the true-peak check
+     '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-shortest', '-movflags', '+faststart', W + '/final.part.mp4'])
 os.replace(W + '/final.part.mp4', W + '/final.mp4')
 
 r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', W + '/final.mp4', '-af', 'ebur128=peak=true', '-f', 'null', '-'],
