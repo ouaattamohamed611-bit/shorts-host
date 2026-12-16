@@ -113,6 +113,17 @@
    ],
    "duration": 48.82,
    "note": "Tip reel: Extrait de Parfum vs Eau de Parfum vs Eau de Toilette (order only, no percentages; facts checked on The Perfume Shop, Marie Claire UK, Sephora UK, Escentual). First voice run heard the Tobacco price as '-ون' (card 8); card 8 was reworded to the first reel's price sentence and the second run had 470 and 520 in the transcript. First build failed the true-peak check (-0.8 dBFS); rebuilt once with mix_final.py LIMIT 0.70 in a temporary copy (-2.2 dBFS, -14.3 LUFS). Repo code unchanged."
+  },
+  {
+   "topic_key": "reel-mexican-tobacco",
+   "media_id": "18149720212719271",
+   "url": "https://www.instagram.com/reel/DhBYNLkB3UT/",
+   "title": "شوكولاتة داكنة في زجاجة عطر؟",
+   "published_at": "2026-12-16",
+   "products": [
+    "Mexican Tobacco"
+   ],
+   "duration": 46.9
   }
  ],
  "failures": [
