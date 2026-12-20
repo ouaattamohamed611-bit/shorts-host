@@ -159,6 +159,18 @@
    ],
    "duration": 49.13,
    "note": "Tip reel: dry skin and perfume (dry skin makes the scent fade faster; moisturize first with an unscented product; spray wrists and neck, do not rub). Facts checked on Estee Lauder UK, Ulta, HowStuffWorks, Woman & Home, Who What Wear; the winter-dryness line rests on one fully read source (Cleveland Clinic) and is hedged with 'قد'. Diamond photos (not Nude Coral) only as decoration on cards 1-5; the price (470) is shown only with Tobacco single photos. Voice job, QA (mean 0.98) and build passed first time (-14.2 LUFS, -1.5 dBFS)."
+  },
+  {
+   "topic_key": "reel-cullinan-diamond-iris",
+   "media_id": "17884112157633322",
+   "url": "https://www.instagram.com/reel/DhLruT3NudI/",
+   "title": "هل جربت عطرا يبدأ بالأناناس؟",
+   "published_at": "2026-12-20",
+   "products": [
+    "Cullinan Diamond Iris"
+   ],
+   "duration": 42.46,
+   "note": "Product reel (single Diamond perfume): facts only from the photo (name, IBRAQ, Eau de Parfum, clear diamond-cut bottle, gold ball cap) and the MyChatBot catalog (starts with a fruity blend of pineapple; 520 MAD read from list_products in this run). Close crops of the same photo (cd-*). Voice QA mean 0.95; cards 9 and 10 scored lower only because the ASR wrote 520, 24 and 72 as digits (all three present). Voice job, QA and build passed first time (-14.1 LUFS, -1.4 dBFS). The add_repo tool was not offered in this session; the repo was already cloned in the working directory."
   }
  ],
  "failures": [

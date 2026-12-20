@@ -1,0 +1,116 @@
+{
+ "topic_key": "reel-cullinan-diamond-iris",
+ "voice": "ar-MA-JamalNeural",
+ "img_note": "/home/claude/reel/img/cd-* are close crops of assets/parfums/cullinan-diamond-iris.jpg (same photo)",
+ "caption": "عطر كيبدا بالأناناس؟ 🍍\nCullinan Diamond Iris من IBRAQ:\n\n✨ Eau de Parfum أنيق\n🌿 كيبدا بمزيج فاكهي من الأناناس\n💎 قنينة شفافة بنقوش الألماس وغطاء ذهبي مستدير\n\n💰 الثمن 520 درهم\n🚚 التوصيل فابور | 💵 الخلاص عند الاستلام\n⏱️ كيوصلك الطلب ما بين 24 و72 ساعة، وتقدر تفحصو وتبدلو ولا ترجعو\n📩 صيفط لينا ميساج باش تكوموندي\n\n#عطور #عطر #المغرب #parfummaroc #monparfum #parfum #maroc #eaudeparfum #diamond #cullinandiamondiris #reels",
+ "cards": [
+  {
+   "kind": "hook",
+   "img": "cullinan-diamond-iris",
+   "lines": [
+    "هل جربت عطرا",
+    "يبدأ {بالأناناس}؟"
+   ],
+   "say": "هَلْ جَرَّبْتَ عِطْرًا يَبْدَأُ بِالْأَنَانَاسِ؟"
+  },
+  {
+   "kind": "",
+   "img": "/home/claude/reel/img/cd-boxname",
+   "lines": [
+    "إنه",
+    "{Cullinan Diamond Iris}"
+   ],
+   "say": "إِنَّهُ كُولِينَانْ دَايْمُونْدْ آيْرِيسْ."
+  },
+  {
+   "kind": "",
+   "img": "/home/claude/reel/img/cd-brand",
+   "lines": [
+    "من {IBRAQ}",
+    "وهو عطر {أنيق}"
+   ],
+   "say": "مِنْ إِبْرَاقْ، وَهُوَ عِطْرٌ أَنِيقٌ."
+  },
+  {
+   "kind": "",
+   "img": "cullinan-diamond-iris",
+   "lines": [
+    "يبدأ بمزيج {فاكهي}",
+    "من {الأناناس}"
+   ],
+   "say": "يَبْدَأُ بِمَزِيجٍ فَاكِهِيٍّ مِنَ الْأَنَانَاسِ."
+  },
+  {
+   "kind": "",
+   "img": "/home/claude/reel/img/cd-pattern",
+   "lines": [
+    "زجاجة {شفافة}",
+    "بنقوش {الألماس}"
+   ],
+   "say": "وَزُجَاجَتُهُ شَفَّافَةٌ، بِنُقُوشِ الْأَلْمَاسِ."
+  },
+  {
+   "kind": "",
+   "img": "/home/claude/reel/img/cd-cap",
+   "lines": [
+    "وغطاء {ذهبي} مستدير",
+    "يزيدها {جمالا}"
+   ],
+   "say": "وَغِطَاؤُهَا ذَهَبِيُّ اللَّوْنِ مُسْتَدِيرٌ، يَزِيدُهَا جَمَالًا."
+  },
+  {
+   "kind": "",
+   "img": "/home/claude/reel/img/cd-edp",
+   "lines": [
+    "بتركيز",
+    "{Eau de Parfum}"
+   ],
+   "say": "وَهُوَ بِتَرْكِيزِ أُو دُو بَارْفَانْ."
+  },
+  {
+   "kind": "",
+   "img": "/home/claude/reel/img/cd-bottle",
+   "lines": [
+    "هدية {مميزة}",
+    "لمن {تحب}"
+   ],
+   "say": "هَدِيَّةٌ مُمَيَّزَةٌ لِمَنْ تُحِبُّ، أَوْ لِنَفْسِكَ."
+  },
+  {
+   "kind": "",
+   "img": "cullinan-diamond-iris",
+   "lines": [
+    "الثمن {520 درهم}",
+    "والتوصيل {مجاني}"
+   ],
+   "say": "الثَّمَنُ: خَمْسُمِائَةٍ وَعِشْرُونَ دِرْهَمًا، وَالتَّوْصِيلُ مَجَّانِيٌّ."
+  },
+  {
+   "kind": "",
+   "img": "/home/claude/reel/img/cd-label",
+   "lines": [
+    "يصلك الطلب",
+    "خلال {24 إلى 72 ساعة}"
+   ],
+   "say": "وَيَصِلُكَ الطَّلَبُ خِلَالَ أَرْبَعٍ وَعِشْرِينَ إِلَى اثْنَتَيْنِ وَسَبْعِينَ سَاعَةً."
+  },
+  {
+   "kind": "",
+   "img": "/home/claude/reel/img/cd-duo",
+   "lines": [
+    "يمكنك {فحص} الطلب",
+    "{وتبديله} أو {إرجاعه}"
+   ],
+   "say": "وَيُمْكِنُكَ فَحْصُ الطَّلَبِ، وَتَبْدِيلُهُ أَوْ إِرْجَاعُهُ."
+  },
+  {
+   "kind": "cta",
+   "img": "cullinan-diamond-iris",
+   "lines": [
+    "الدفع عند الاستلام",
+    "راسلنا {الآن}"
+   ],
+   "say": "وَالدَّفْعُ عِنْدَ الِاسْتِلَامِ. رَاسِلْنَا الْآنَ."
+  }
+ ]
+}
