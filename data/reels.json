@@ -171,6 +171,19 @@
    ],
    "duration": 42.46,
    "note": "Product reel (single Diamond perfume): facts only from the photo (name, IBRAQ, Eau de Parfum, clear diamond-cut bottle, gold ball cap) and the MyChatBot catalog (starts with a fruity blend of pineapple; 520 MAD read from list_products in this run). Close crops of the same photo (cd-*). Voice QA mean 0.95; cards 9 and 10 scored lower only because the ASR wrote 520, 24 and 72 as digits (all three present). Voice job, QA and build passed first time (-14.1 LUFS, -1.4 dBFS). The add_repo tool was not offered in this session; the repo was already cloned in the working directory."
+  },
+  {
+   "topic_key": "reel-damj-al-itr",
+   "media_id": "17856886803697233",
+   "url": "https://www.instagram.com/reel/DhOQd9BK23z/",
+   "title": "هل جربت مزج عطرين معا؟",
+   "published_at": "2026-12-21",
+   "products": [
+    "Emerald Soul Diamond",
+    "Nude Coral Diamond"
+   ],
+   "duration": 53.5,
+   "note": "Tip reel: layering two perfumes (start with two and few sprays; heavier first; e.g. woody with citrus; avoid two heavy ones; test on skin and wait). Facts checked on T3, Scentbird, Rituals, Who What Wear, Marie Claire. Voice job and QA passed first time (mean 0.98). Built twice: after looking at the frames, the Latin product names on cards 8-9 were moved to line 1 (as line 2 they showed for under 1 s). thumb_offset 2000 instead of 2500 because the hook card ends at 2.44 s (2500 ms is a crossfade). -14.1 LUFS, -1.2 dBFS. The add_repo tool was not offered in this session; the repo was already cloned in the working directory."
   }
  ],
  "failures": [
