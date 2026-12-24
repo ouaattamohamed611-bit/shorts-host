@@ -213,6 +213,18 @@
    ],
    "duration": 50.27,
    "note": "Tip reel: how to test a perfume before buying (no more than three scents per session with a short break; paper strip to narrow down and skin to decide; do not judge the first sniff, wait at least half an hour; smell it again after a few hours). Facts checked on Ulta, Parfinity, Embark, Harper's Bazaar Singapore, The Perfume Shop, Scentbird, Business Insider (via AOL), Jean Coutu, T3, Gulf News; the sources give two, three or three to four scents per session, so the reel says no more than three. Diamond photos only; the price (520 MAD) was read from list_products in this run and is shown only with Diamond photos. Voice job (83 s), QA (mean 0.97, min 0.80; card 9 scored lower only because the ASR wrote 520 as digits; four, three and half an hour were all present) and build passed first time (-14.2 LUFS, -1.7 dBFS). thumb_offset 2000 because the hook card ends at 2.49 s. The add_repo tool was not offered in this session; the repo was already cloned in the working directory."
+  },
+  {
+   "topic_key": "reel-cuban-tobacco",
+   "media_id": "18124075633982611",
+   "url": "https://www.instagram.com/reel/DhV_ByzBg_n/",
+   "title": "كاكاو وتبغ في زجاجة واحدة؟",
+   "published_at": "2026-12-24",
+   "products": [
+    "Cuban Tobacco"
+   ],
+   "duration": 45.52,
+   "note": "Product reel (single Tobacco perfume): facts only from the photo (name, IBRAHEEM AL.QURASHI, Extrait de Parfum, 100 ml, brown ribbed bottle, gold ribbed cap, Tobacco Collection band on the box) and the MyChatBot catalog (warm and rich; starts with cocoa and Cuban tobacco; 470 MAD read from list_products in this run). Close crops of the same photo (cb-*). First voice job failed with HTTP 401 from Azure speech-to-text after 10 of 12 cards; the retry passed. Voice QA mean 0.94 (min 0.66): cards 9 and 10 scored lower only because the ASR wrote 470, 24 and 72 as digits (all present; 100 too). Build passed first time (-14.2 LUFS, -1.7 dBFS). thumb_offset 2500 (the hook card ends at 2.97 s). The add_repo tool was not offered in this session; the repo was already cloned in the working directory."
   }
  ],
  "failures": [
